@@ -1,0 +1,12 @@
+SALES ANALYSIS SUMMARY
+======================
+Rows analyzed: 500
+Unique orders: 500
+Total sales: $441,295.70
+Total profit: $117,674.07
+Average order value: $882.59
+Profit margin: 26.67%
+Top product by sales: Laptop
+Top region by sales: South
+
+Generated files: cleaned_sales_data.csv, sales_by_month.csv, sales_by_product.csv, sales_analysis_dashboard.png
